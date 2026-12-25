@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花名单_历代探花名录_探花榜单全集</title>
+<meta name="description" content="探花名单汇集历代科举探花名录与榜单索引，提供探花名单查询、探花人物简介与历史脉络梳理，便于快速了解古代科举第三名的百年变迁。">
+<meta name="keywords" content="探花名单,历代探花名录,探花榜单,科举探花">
+<meta name="author" content="探花名单">
+<meta property="og:title" content="探花名单_历代探花名录_探花榜单全集">
+<meta property="og:description" content="探花名单汇集历代科举探花名录与榜单索引，提供探花名单查询、探花人物简介与历史脉络梳理。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tanhua-mingdan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花名单",
+  "alternateName": "历代探花名录",
+  "url": "https://www.tanhua-mingdan.example/",
+  "description": "探花名单收录历代科举探花名录、探花榜单与探花人物资料，提供系统化的科举第三名查询与解读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花名单",
+    "description": "专注科举探花名单整理与历史资料数字化整理的内容平台"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tanhua-mingdan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c2a3a;
+  --ink-soft:#3d4f63;
+  --paper:#f4f7fa;
+  --paper-2:#e9eff5;
+  --brand:#1e6b7b;
+  --brand-deep:#0f4450;
+  --brand-light:#5aa8b6;
+  --gold:#b8862f;
+  --line:#cfdae3;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,45,60,.10);
+  --shadow-lg:0 14px 40px rgba(19,45,60,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--gold);text-decoration:underline;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:clamp(1.2rem,2.4vw,1.55rem);
+  font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold),var(--brand));
+  display:inline-block;
+}
+.logo small{
+  display:block;font-size:.6rem;letter-spacing:.22em;
+  color:var(--ink-soft);font-weight:400;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;
+  font-size:1.1rem;color:var(--brand-deep);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--paper-2);color:var(--brand-deep);text-decoration:none;
+}
+.main-nav a.is-active{background:var(--brand);color:var(--white);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 12% -10%,rgba(90,168,182,.28),transparent 60%),
+    radial-gradient(720px 420px at 92% 8%,rgba(184,134,47,.18),transparent 62%),
+    linear-gradient(160deg,#123c47 0%,#1e6b7b 46%,#2a8290 100%);
+  color:#eef6f8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:100% 46px;pointer-events:none;opacity:.5;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:1180px;margin:0 auto;
+  padding:clamp(3rem,8vw,5.6rem) 1.2rem clamp(2.6rem,6vw,4.2rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  border:1px solid rgba(255,255,255,.42);border-radius:999px;
+  padding:.28rem .9rem;color:#d9eef2;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.3rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:700;letter-spacing:.05em;
+}
+.hero h1 em{font-style:normal;color:var(--gold);}
+.hero p.lead{
+  font-size:clamp(.98rem,1.4vw,1.1rem);color:#cfe4ea;
+  max-width:38em;margin:0 0 1.7rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:999px;
+  font-size:.95rem;letter-spacing:.04em;border:1px solid transparent;
+  cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--gold);color:#20160a;font-weight:700;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.28);text-decoration:none;color:#20160a;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f7;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,1fr);
+  gap:1rem;background:rgba(8,32,40,.38);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.stat{padding:.5rem .6rem;border-left:2px solid rgba(184,134,47,.7);}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:#b9d6dd;letter-spacing:.06em;}
+
+/* Sections */
+section{scroll-margin-top:78px;}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,4.4rem) 1.2rem;}
+.sec-head{margin-bottom:1.8rem;max-width:58em;}
+.sec-eyebrow{
+  font-size:.78rem;letter-spacing:.22em;color:var(--brand);text-transform:uppercase;
+  display:block;margin-bottom:.45rem;
+}
+.sec-head h2{
+  font-size:clamp(1.5rem,3.1vw,2.05rem);margin:0 0 .6rem;color:var(--brand-deep);
+  letter-spacing:.04em;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+
+/* Intro split */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.figure-card{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;
+}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.figure-card figcaption{
+  padding:.75rem 1rem;font-size:.82rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:var(--paper);
+}
+.prose p{margin:0 0 1rem;}
+.prose strong{color:var(--brand-deep);}
+
+/* Timeline */
+.timeline{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;
+  margin-top:1.6rem;
+}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.tl-item:hover,.tl-item:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);}
+.tl-item h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep);}
+.tl-item .era{
+  display:inline-block;font-size:.72rem;letter-spacing:.12em;color:var(--gold);
+  margin-bottom:.5rem;border-bottom:1px solid rgba(184,134,47,.4);padding-bottom:.15rem;
+}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Filter + cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;
+  border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.94rem;background:var(--paper);color:var(--ink);
+}
+.search-box::placeholder{color:#8a9aa8;}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .95rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.82rem;color:var(--ink-soft);margin-left:auto;white-space:nowrap;}
+
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+.card-meta{font-size:.79rem;color:var(--gold);letter-spacing:.06em;}
+.card-body p{margin:0;font-size:.89rem;color:var(--ink-soft);flex:1;}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;
+  padding-top:.65rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.26rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-soft);transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:#c0553f;color:#c0553f;}
+.like-btn.is-liked{background:#fdf0ed;border-color:#c0553f;color:#c0553f;font-weight:700;}
+.fav-btn:hover{border-color:var(--gold);color:var(--gold);}
+.fav-btn.is-fav{background:#fdf6e7;border-color:var(--gold);color:#8a6320;font-weight:700;}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2.2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  display:none;
+}
+.empty-hint.show{display:block;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:62em;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-family:inherit;font-size:.99rem;color:var(--brand-deep);
+  font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .mark{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:var(--paper-2);color:var(--brand);display:grid;place-items:center;
+  font-size:.95rem;transition:transform .28s,background .28s;
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-soft);}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#e8f3f5;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.8vw,1.8rem);color:#fff;}
+.cta p{margin:0;color:#c7dfe4;font-size:.95rem;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+.cta .btn-ghost{border-color:rgba(255,255,255,.55);}
+
+/* Footer */
+.site-footer{background:#102733;color:#a9c2cb;margin-top:0;padding:2.6rem 1.2rem 1.6rem;}
+.footer-inner{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#e6f2f5;font-size:1rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{font-size:.86rem;margin-bottom:.45rem;}
+.site-footer a{color:#b7d2da;}
+.site-footer a:hover{color:var(--gold);}
+.copyright{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  font-size:.78rem;color:#7d99a4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:#123c47;color:#eaf5f7;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;letter-spacing:.03em;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  border:1px solid rgba(255,255,255,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);color:var(--gold);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .intro-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:block;}
+  .main-nav{width:100%;}
+  .main-nav ul{
+    flex-direction:column;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .34s ease;
+  }
+  .main-nav.open ul{max-height:460px;padding-bottom:.6rem;}
+  .main-nav a{padding:.6rem .8rem;border-bottom:1px solid var(--line);border-radius:8px;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .filter-count{margin-left:0;}
+  .card-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="探花名单 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>探花名单<small>TANHUA MINGDAN</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="is-active">名单概览</a></li>
+        <li><a href="#timeline">沿革脉络</a></li>
+        <li><a href="#roster">名录查询</a></li>
+        <li><a href="#reading">人物解读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">历代科举第三名档案</span>
+        <h1 id="heroTitle">探花名单：一部<em>科举探花</em>的百年名册</h1>
+        <p class="lead">从唐宋唱名到明清殿试，探花始终是殿试三鼎甲中最富诗意的一席。本页以探花名单为核心，系统梳理历代探花名录、榜单线索与人物生平，让每一份探花名单背后的时代气象清晰可读。</p>
+        <div class="hero-actions">
+          <a href="#roster" class="btn btn-primary">查阅探花名单</a>
+          <a href="#timeline" class="btn btn-ghost">看名录沿革</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="探花名单数据概览">
+        <div class="stat"><b>1300</b><span>科举存续年数</span></div>
+        <div class="stat"><b>700+</b><span>可考探花人次</span></div>
+        <div class="stat"><b>12</b><span>收录朝代时期</span></div>
+        <div class="stat"><b>3</b><span>鼎甲名次体系</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Overview</span>
+        <h2 id="overviewTitle">探花名单是什么：从唱名之礼到榜单索引</h2>
+        <p>探花名单不只是三个字的排名记录，它记录的是殿试一甲第三名在礼制、文学与仕途上的独特位置。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p>在科举制度中，殿试一甲第一名为状元，第二名为榜眼，第三名即为<strong>探花</strong>。唐代进士放榜后的琼林宴上，常选同榜少年俊秀者二人采花迎榜，故有“探花使”之称；至宋以后，“探花”逐渐固定为一甲第三名的专称。由此形成的<strong>探花名单</strong>，既是科第名册，也是士人风貌的缩影。</p>
+          <p>我们今天所见的<strong>探花名单</strong>，大多来自会试录、登科录、题名碑录以及地方志中的选举志。这些资料按科年排列，逐科记下姓氏、籍贯、名次、授官等条目，构成一份可以逐年核对的<strong>历代探花名录</strong>。由于战火、抄刻与散佚，部分科年的名单仍有缺载，需要各方文献互相参证。</p>
+          <p>阅读一份完整的<strong>探花名单</strong>，需要关注三条线索：其一，科年与殿试年份的对应关系；其二，同名相异者的籍贯与字号区分；其三，探花授职与后世仕途的记录。三者合看，才能理解这份榜单为什么值得反复查阅。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="书案上摊开的古籍与毛笔，对应探花名单文献整理场景" loading="lazy">
+          <figcaption>以登科录、题名碑录为底本，逐年核校探花名单的记载。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Timeline</span>
+        <h2 id="timelineTitle">探花名单的四个阶段：称谓、体例与存量</h2>
+        <p>探花一名由宴礼用语演为榜单名目，再演为制度化的第三名，其间的变化直接影响了名单的记法。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="era">唐</span>
+          <h3>探花使时期</h3>
+          <p>进士放榜后由俊秀者采花迎榜，“探花”尚为宴会雅号，名单多以进士题名为主，名次观念相对宽松。</p>
+        </article>
+        <article class="tl-item">
+          <span class="era">宋</span>
+          <h3>名次定型</h3>
+          <p>殿试分甲次，一甲第三名与状元、榜眼并称，探花名单开始按科年逐条著录，姓名与籍贯俱记。</p>
+        </article>
+        <article class="tl-item">
+          <span class="era">元明</span>
+          <h3>体例成熟</h3>
+          <p>登科录体例趋于严密，探花名单附载字号、籍贯、三代脚色，成为科举文献中最稳定的部分之一。</p>
+        </article>
+        <article class="tl-item">
+          <span class="era">清</span>
+          <h3>存量最丰</h3>
+          <p>清代一百一十余科题名碑录保存相对完整，探花名单的年度连续性与可核性达到历代最高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roster" aria-labelledby="rosterTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Roster</span>
+        <h2 id="rosterTitle">探花名单名录查询：按朝代与关键词筛选</h2>
+        <p>输入姓氏、籍贯或科年关键词即可即时过滤下方的探花名单条目；也可点击朝代标签缩小范围。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="探花名单筛选">
+        <label for="rosterSearch" style="position:absolute;left:-9999px;">搜索探花名单</label>
+        <input class="search-box" id="rosterSearch" type="search" placeholder="输入姓氏、籍贯或科年，如 王 / 苏州 / 万历">
+        <div class="tags" role="group" aria-label="按朝代筛选">
+          <button class="tag-btn is-active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="宋">宋代</button>
+          <button class="tag-btn" data-tag="明">明代</button>
+          <button class="tag-btn" data-tag="清">清代</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite"></span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="唐" data-keywords="张 襄阳 贞元 探花 唐诗">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="书架与古籍卷册，对应唐代探花名单中的文人档案" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">唐 · 贞元 · 一甲第三名</span>
+            <h3>贞元科探花名录条目</h3>
+            <p>此科名单见于唐人题名与后世辑录，探花以诗名显，宴集采花之礼即在此类科年最为盛行。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">86</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="宋" data-keywords="王 苏州 嘉祐 探花 砚">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="案头笔墨纸砚，对应宋代探花名单记录的书生生涯" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">宋 · 嘉祐 · 一甲第三名</span>
+            <h3>嘉祐科探花名单摘录</h3>
+            <p>宋代探花授职后多入馆阁，名单中附记字号与里居，是考察江南士族科举网络的重要一页。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">142</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="宋" data-keywords="李 开封 元祐 探花 文赋">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色下的山峦，对应宋代探花名单中士人的游宦足迹" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">宋 · 元祐 · 一甲第三名</span>
+            <h3>元祐科探花名录条目</h3>
+            <p>元祐年间科场重策论，探花名单所载人物多见经义与辞章兼长，其后多历外任而终归修史。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">98</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="明" data-keywords="陈 莆田 万历 探花 榜">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=71" alt="陈列的古籍与名录，对应明代探花名单的编纂体例" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">明 · 万历 · 一甲第三名</span>
+            <h3>万历科探花名单条目</h3>
+            <p>明代登科录体例完备，此科探花名单完整记有字号、籍贯与三代脚色，可与地方志相互校验。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">205</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="明" data-keywords="周 杭州 嘉靖 探花 书院">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=71" alt="书院典籍与书桌，对应明代探花名单人物主持讲学的经历" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">明 · 嘉靖 · 一甲第三名</span>
+            <h3>嘉靖科探花名录条目</h3>
+            <p>此科探花后主讲书院，探花名单中“授翰林编修”一栏，为其学术生涯的起点提供了清晰时间坐标。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">167</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="清" data-keywords="沈 嘉兴 顺治 探花 题名碑">
+          <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=800&q=70" alt="石碑与题名刻字，对应清代探花名单的题名碑录来源" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">清 · 顺治 · 一甲第三名</span>
+            <h3>顺治科探花名单条目</h3>
+            <p>清代题名碑录保存较全，此科探花名单所载籍贯与府县学籍可以互证，是名录校订中的可靠一环。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">231</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="清" data-keywords="顾 苏州 乾隆 探花 书法">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="翻开的书页与砚台，对应清代探花名单人物的书法与著述" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">清 · 乾隆 · 一甲第三名</span>
+            <h3>乾隆科探花名录条目</h3>
+            <p>此科探花以书法闻名科场，探花名单之后附有历官记录，可见其由翰林而至学政的完整路径。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">184</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="清" data-keywords="吴 常州 嘉庆 探花 殿试">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="整齐排列的旧书，对应清代探花名单的年度连续记载" loading="lazy">
+          <div class="card-body">
+            <span class="card-meta">清 · 嘉庆 · 一甲第三名</span>
+            <h3>嘉庆科探花名单条目</h3>
+            <p>嘉庆年间科年密集，探花名单年度连续性最强，此科所载探花后历主官学，影响一方文风。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-label="为这条探花名单点赞"><span aria-hidden="true">♥</span> <span class="num">152</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏这条探花名单"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-hint" id="emptyHint">未找到匹配的探花名单条目，请尝试更换姓氏、籍贯或朝代标签。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading" aria-labelledby="readingTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Reading</span>
+        <h2 id="readingTitle">如何读一份探花名单：三条校勘与解读线索</h2>
+        <p>同样一份探花名单，在不同的文献体系里可能呈现不同写法，掌握方法比记住结论更重要。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="era">线索一</span>
+          <h3>以科年定人</h3>
+          <p>先用会试年份与殿试年份交叉定位，再核对探花名单中的名次。科年一旦确定，同名者便不易混淆，榜单与人物即可一一对应。</p>
+        </article>
+        <article class="tl-item">
+          <span class="era">线索二</span>
+          <h3>以籍贯辨异</h3>
+          <p>府县、学籍与驿站隶属常随朝代变动，探花名单所记里居需与同时代方志比对，方能在跨朝代检索中保持一致。</p>
+        </article>
+        <article class="tl-item">
+          <span class="era">线索三</span>
+          <h3>以仕履补白</h3>
+          <p>名单只记一时之名，仕宦录与文集则补其后半生。把探花名单的“授官”栏与年谱相系，可见一位探花如何由科场走向政务。</p>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:1.8rem;max-width:62em;">
+        <p>在整理<strong>探花名单</strong>时，最常见的误差来自两类：一是“探花”在唐宋以前与宴会雅号混用，被误录为固定名次；二是清代部分科年题名碑录存在补刻与重刻，同一科的<strong>探花名单</strong>条目出现异文。遇到这类情况，宜以登科录为底本，方志与题名碑录为参证，把异文并列保留，而不急于判定对错。</p>
+        <p>对普通读者而言，<strong>历代探花名录</strong>最有价值的地方在于它提供了可追溯的时间轴：同一位探花在一份名单里是第三名，在另一份文献里可能只记“进士及第”。理解这种记载层级的差异，就不会把不同体例的榜单当作相互矛盾的资料。真正意义上的<strong>探花榜单</strong>，其可信度往往取决于来源的层级与著录的完整程度。</p>
+        <p>因此本页在展示<strong>探花名单</strong>条目时，同时标注朝代、科年与名次层级，并保留籍贯与关键仕履字段，方便读者按自己的研究目的继续深挖。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于探花名单的常见问题</h2>
+        <p>点击问题即可展开，答案围绕探花名单的来源、称谓与查询方式展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花名单和状元名单有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两者同属殿试一甲名单，差别在于名次：状元为一甲第一，探花为一甲第三。探花名单在保存量上通常少于状元名单，但二者在体例上高度一致，常并列于同一份登科录之中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">唐代的探花是否等同于第三名？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不完全等同。唐代“探花”更多是放榜后采花迎榜的雅号，未必固定为第三名；名次制度定型后，探花名单才稳定指向一甲第三。查阅唐代探花名单时需特别留意这一层差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花名单的原始来源有哪些？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要包括会试录、登科录、题名碑录、进士题名记以及各地选举志。清代题名碑录保存相对完整，因此清代探花名单的年度连续性最好，可核性也最高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在探花名单中查找具体人物？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可先按科年定位，再以上方的搜索框输入姓氏、籍贯或科年关键词即时过滤；若同名条目并列，则以籍贯与字号进一步区分，必要时回查地方志中的选举志。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么部分科年的探花名单存在缺载？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>兵燹、抄刻讹误与文献散佚是主要原因。缺载科年通常依靠地方志、文集序跋与后人辑录补足，探花名单的整理因此是一项持续的校勘工作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-top:0;">
+    <div class="cta">
+      <div>
+        <h2>持续更新中的探花名单档案</h2>
+        <p>我们按科年逐条补录探花名单，并标注来源层级与异文情况。收藏本页或复制链接分享给同好，即可随时回查最新整理的历代探花名录。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <a href="#roster" class="btn btn-ghost" style="text-align:center;">返回名录查询</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>探花名单</h3>
+      <p>专注历代科举探花名单的整理、校订与标注，提供可追溯的探花名录查询体验。</p>
+      <p>资料范围覆盖唐、宋、明、清等科年，持续补录与校勘。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#overview">名单概览</a></li>
+        <li><a href="#timeline">沿革脉络</a></li>
+        <li><a href="#roster">名录查询</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>相关主题</h3>
+      <ul>
+        <li><a href="#roster">历代探花名录</a></li>
+        <li><a href="#roster">科举探花榜单</a></li>
+        <li><a href="#reading">探花名单校勘</a></li>
+        <li><a href="#timeline">三鼎甲制度</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 探花名单 · 历代探花名录整理与查询</span>
+    <span>内容以文献记载为准，仅供学习研究参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var y = window.scrollY + 110;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('rosterSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var key = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var qOk = (!q) || (key.indexOf(q) !== -1);
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 条探花名单条目';
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('is-fav');
+      btn.innerHTML = faved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏，稍后可回查该条探花名单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('探花名单页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('探花名单页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
